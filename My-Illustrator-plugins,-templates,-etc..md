@@ -78,7 +78,7 @@ $ bash <(curl -sL https://git.io/vzovJ)
 
 **Adobe Illustrator pixel perfect dither patterns.**
 
-(no installation script)
+*(no installation script)*
 
 ## Colors
 
@@ -90,3 +90,10 @@ $ bash <(curl -sL https://git.io/vzovJ)
 $ bash <(curl -sL https://git.io/vzonQ)
 ```
 
+## Works in progress
+
+### [illy-px](https://github.com/mhulse/illy-px)
+
+**Illustrator extension to help with pixel art (work in progress!)**
+
+*(no installation script)*
