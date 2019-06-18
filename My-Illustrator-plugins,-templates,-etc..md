@@ -97,3 +97,11 @@ $ bash <(curl -sL https://git.io/vzonQ)
 **Illustrator extension to help with pixel art (work in progress!)**
 
 *(no installation script)*
+
+## Tools
+
+### [slinky-cli](https://github.com/mhulse/slinky-cli)
+
+**Reverse Symlink CLI**
+
+See that repo’s WIKI: [Configs for Adobe Applications](https://github.com/mhulse/slinky-cli/wiki/Configs-for-Adobe-Applications)
