@@ -12,3 +12,12 @@ Navigate to <kbd>Edit</kbd> > <kbd>Keyboard Shortcuts</kbd> and make these chang
 
 ![image](https://user-images.githubusercontent.com/218624/59941941-54d44e00-9413-11e9-8e09-536b4cbcabd4.png)
 
+I also like to use the Dynamic Sketch Tool, so:
+
+## Dynamic Sketch Tool
+
+Navigate to <kbd>Edit</kbd> > <kbd>Keyboard Shortcuts</kbd> and make these changes:
+
+![image](https://user-images.githubusercontent.com/218624/59942191-dcba5800-9413-11e9-97f0-f1dd979e76b9.png)
+
+(todo: add screen shot of preferences I like to use for sketching)
