@@ -1,23 +1,16 @@
-## Keyboard shortcuts for InkScribe and PathScribe
+## Keyboard shortcuts
 
-[InkScribe](https://astutegraphics.com/software/inkscribe/) and [VectorScribe’s PathScribe](https://astutegraphics.com/software/vectorscribe/) are much more useful tools when compared to the built-in pen and direct selection tools.
+Arguably, all of [Astute Gaphics](https://astutegraphics.com/)’ plugins are superior to the built-in Illustrator tools. In order to make these tools more accessible, you can make adjustments to your keyboard shortcuts.
 
-The one drawback to using InkScribe is that it can’t edit multiple points or handles at a single time. This is where PathScribe comes in handy (it **can** do those things, better than the pen tool does).
+Navigate to <kbd>Edit</kbd> > <kbd>Keyboard Shortcuts</kbd> and make these changes (the shortcuts are up to you):
 
-Because of this, I want to modify my keyboard shortcuts to make jumping between the two tools as quick and painless as possible.
+tool | shortcut | default
+--- | --- | ---
+Pen | 1 | P
+InkScribe | 2 |
+Dynamic Sketch | 3 |
+PathScribe | 4 |
+Extend Path Tool | 5 |
+Reposition Point Tool | 6 |
 
-Navigate to <kbd>Edit</kbd> > <kbd>Keyboard Shortcuts</kbd> and make these changes:
-
-![image](https://user-images.githubusercontent.com/218624/59941908-3ec68d80-9413-11e9-9719-acca1a73b7b0.png)
-
-![image](https://user-images.githubusercontent.com/218624/59941941-54d44e00-9413-11e9-8e09-536b4cbcabd4.png)
-
-I also like to use the Dynamic Sketch Tool, so:
-
-## Dynamic Sketch Tool
-
-Navigate to <kbd>Edit</kbd> > <kbd>Keyboard Shortcuts</kbd> and make these changes:
-
-![image](https://user-images.githubusercontent.com/218624/59942191-dcba5800-9413-11e9-97f0-f1dd979e76b9.png)
-
-(todo: add screen shot of preferences I like to use for sketching)
+**Note:** When using Illustrator’s Pen tool, you can access the the Direct Selection and Anchor Point tools by holding down one, or a combination of, the <kbd>COMMAND</kbd> and <kbd>OPTION</kbd> keys.
