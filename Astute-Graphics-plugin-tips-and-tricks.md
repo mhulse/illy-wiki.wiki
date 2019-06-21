@@ -1,6 +1,6 @@
 ## Keyboard shortcuts
 
-Arguably, all of [Astute Gaphics](https://astutegraphics.com/)’ plugins are superior to the built-in Illustrator tools. In order to make these tools more accessible, you can make adjustments to your keyboard shortcuts.
+Arguably, all of [Astute Gaphics](https://astutegraphics.com/)’ plugins are superior to the built-in Illustrator tools. In order to make these tools more accessible, you can modify to your keyboard shortcuts.
 
 Navigate to <kbd>Edit</kbd> > <kbd>Keyboard Shortcuts</kbd> and make these changes (the shortcuts are up to you):
 
